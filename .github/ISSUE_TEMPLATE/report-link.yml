@@ -1,0 +1,52 @@
+name: Report a link problem
+description: Report a missing page, redirect, or access problem in the list.
+title: "[Link] "
+body:
+  - type: input
+    id: resource-name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: listed-url
+    attributes:
+      label: URL currently listed
+    validations:
+      required: true
+  - type: dropdown
+    id: readme
+    attributes:
+      label: Where you found the link
+      options:
+        - English README
+        - 简体中文 README
+        - Both READMEs
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: What happened
+      options:
+        - Page not found or removed (404 or 410)
+        - Redirected or moved
+        - Site verification page or rate limit
+        - Account, purchase, or institutional access required
+        - Regional restriction
+        - Timeout or temporary server error
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Steps and observations
+      description: Include when and how you checked. If relevant, give the error text, the browser, and your country or region.
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Possible replacement URL
+      description: If available, link to the same material on an official site.

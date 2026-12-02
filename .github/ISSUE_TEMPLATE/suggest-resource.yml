@@ -1,0 +1,72 @@
+name: Suggest a resource
+description: Recommend a classical music resource for the list.
+title: "[Resource] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the English and Chinese lists for the same name or material before submitting.
+        You can write in English or 简体中文.
+  - type: input
+    id: resource-name
+    attributes:
+      label: Official resource name
+    validations:
+      required: true
+  - type: input
+    id: resource-url
+    attributes:
+      label: Official URL
+      description: Use the stable page where readers can access the material.
+      placeholder: https://example.org/resource
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Section
+      options:
+        - Getting Started
+        - Listening & Recordings
+        - Composers & Knowledge
+        - Sheet Music & Archives
+        - Learning & Performance
+    validations:
+      required: true
+  - type: input
+    id: subcategory
+    attributes:
+      label: Subcategory
+      description: Pick an existing subcategory from either README.
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: Access level
+      options:
+        - Free
+        - Freemium
+        - Paid
+        - Still needs verification
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description and reasons to include it
+      description: Explain what readers can use it for and what it adds to the list.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Access and verification
+      description: Share what you checked and note any account, payment, regional, language, or copyright conditions relevant to using it.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: If you are affiliated with the resource, describe your connection.
